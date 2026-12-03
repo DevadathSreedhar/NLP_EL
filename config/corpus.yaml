@@ -1,0 +1,52 @@
+corpus_version: "1.0.0"
+seed: 42
+target_total_tokens:
+  min: 5000000
+  max: 10000000
+
+domains:
+  wiki:
+    name: "Kannada Wikipedia"
+    license: "CC BY-SA 4.0"
+    dump_url: "https://dumps.wikimedia.org/knwiki/latest/knwiki-latest-pages-articles.xml.bz2"
+    hf_fallback: "wikimedia/wikipedia"
+    hf_config: "20231101.kn"
+    target_tokens: 3000000
+  news:
+    name: "Kannada News Portals"
+    license: "Academic Use Only (Non-Redistributable)"
+    delay_seconds: 1.5
+    max_pages_per_site: 5000
+    target_tokens: 3000000
+    sites:
+      - name: "BBC News Kannada"
+        base_url: "https://www.bbc.com/kannada"
+        sitemap_or_feeds:
+          - "https://www.bbc.com/kannada/index.xml"
+      - name: "Prajavani"
+        base_url: "https://www.prajavani.net"
+      - name: "Udayavani"
+        base_url: "https://www.udayavani.com/kannada"
+      - name: "Vijay Karnataka"
+        base_url: "https://vijaykarnataka.com"
+      - name: "Kannada Prabha"
+        base_url: "https://www.kannadaprabha.com"
+  web:
+    name: "IndicCorp / Sangraha Kannada Web Slice"
+    license: "CC0 / Upstream Open License"
+    hf_candidates:
+      - dataset: "ai4bharat/sangraha"
+        config: "verified"
+        split: "kan"
+      - dataset: "ai4bharat/IndicCorpV2"
+        config: "kan_Knda"
+        split: "train"
+      - dataset: "uonlp/CulturaX"
+        config: "kn"
+        split: "train"
+    target_tokens: 3000000
+  lit:
+    name: "Kannada Wikisource (Public Domain)"
+    license: "Public Domain / CC BY-SA"
+    dump_url: "https://dumps.wikimedia.org/knwikisource/latest/knwikisource-latest-pages-articles.xml.bz2"
+    target_tokens: 1000000

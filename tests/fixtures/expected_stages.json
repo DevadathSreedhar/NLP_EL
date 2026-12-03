@@ -1,0 +1,31 @@
+{
+  "fixture_name": "sample_corpus_v1",
+  "min_lines": 300,
+  "required_akshara_counts": {
+    "ಕನ್ನಡ": 3,
+    "ಕರ್ನಾಟಕ": 4,
+    "ಪ್ರಸ್ತಾಪ": 3,
+    "ಸ್ವಾತಂತ್ರ್ಯ": 3,
+    "ವಿದ್ಯಾರ್ಥಿ": 3
+  },
+  "stage_assertions": {
+    "S1_markup_strip": {
+      "must_remove": ["https://kn.wikipedia.org/wiki/ಕರ್ನಾಟಕ", "contact@kobs-nlp.org", "&nbsp;", "<ref>ಉಲ್ಲೇಖ</ref>"]
+    },
+    "S2_unicode_norm": {
+      "nfc_collapse_min_pairs": 3,
+      "must_canonicalize_quotes": true
+    },
+    "S3_joiner_policy": {
+      "strip_redundant_removes_extra_joiners": true,
+      "strip_redundant_preserves_virama_joiner": true
+    },
+    "S6_script_filter": {
+      "pure_kannada_excludes_latin": ["Bengaluru", "Unicode"],
+      "pure_kannada_excludes_devanagari": ["भारत", "नमस्ते"]
+    },
+    "S7_dedup": {
+      "removes_exact_duplicates": true
+    }
+  }
+}

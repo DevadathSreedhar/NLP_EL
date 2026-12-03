@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Data (git-ignored except manifests & gold sets)
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/cache/*
+!data/cache/.gitkeep
+data/annotations/*
+!data/annotations/.gitkeep
+!data/annotations/stems_gold.jsonl
+!data/annotations/seg_gold.jsonl
+!data/manifest.json
+data/*.sqlite*
+
+# Frontend
+web/node_modules/
+web/dist/
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db

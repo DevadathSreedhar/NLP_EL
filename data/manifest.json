@@ -1,0 +1,72 @@
+{
+  "corpus_version": "1.0.0",
+  "seed": 42,
+  "sample_mode": false,
+  "sources": {
+    "wiki": {
+      "name": "Kannada Wikipedia",
+      "domain": "wiki",
+      "url": "https://dumps.wikimedia.org/knwiki/latest/knwiki-latest-pages-articles.xml.bz2",
+      "retrieved_at": "2026-12-03T16:48:14.476070+00:00",
+      "license": "CC BY-SA 4.0",
+      "sha256": "8f72be72365eff85675629d36dd14b69173e68ca5dfe44463e8f8a9bb011091e",
+      "raw_bytes": 443843390,
+      "doc_count": 35954,
+      "excluded_legacy_docs": 0,
+      "token_counts": {
+        "raw_s0": 19510007
+      }
+    },
+    "news": {
+      "name": "Kannada News Portals",
+      "domain": "news",
+      "url": "https://www.bbc.com/kannada, https://www.prajavani.net, https://www.udayavani.com/kannada, https://vijaykarnataka.com, https://www.kannadaprabha.com",
+      "retrieved_at": "2026-12-03T16:10:55.547041+00:00",
+      "license": "Academic Use Only (Non-Redistributable)",
+      "sha256": "f7cc2f41207b8312881b9d6e67df188e44f5d6570335879aaa839f1d8d8d6f07",
+      "raw_bytes": 29963,
+      "doc_count": 17,
+      "excluded_legacy_docs": 0,
+      "token_counts": {
+        "raw_s0": 1514
+      }
+    },
+    "web": {
+      "name": "IndicCorp / Sangraha Kannada Web Slice",
+      "domain": "web",
+      "url": "ai4bharat/sangraha (verified/kan)",
+      "retrieved_at": "2026-12-03T16:23:28.642628+00:00",
+      "license": "CC0 / Upstream Open License",
+      "sha256": "6bdf6d595d712ee01eb46e381b91804cf24d775316d23dd6f27e2274c5877258",
+      "raw_bytes": 64323008,
+      "doc_count": 11696,
+      "excluded_legacy_docs": 1,
+      "token_counts": {
+        "raw_s0": 2999584
+      }
+    },
+    "lit": {
+      "name": "Kannada Wikisource (Public Domain)",
+      "domain": "lit",
+      "url": "https://dumps.wikimedia.org/knwikisource/latest/knwikisource-latest-pages-articles.xml.bz2",
+      "retrieved_at": "2026-12-03T16:34:12.877990+00:00",
+      "license": "Public Domain / CC BY-SA",
+      "sha256": "9a7b74a4d09b5821921504931b09bd1a7962908528e43ee2cf1111c07a013fa2",
+      "raw_bytes": 195967783,
+      "doc_count": 14788,
+      "excluded_legacy_docs": 0,
+      "token_counts": {
+        "raw_s0": 8293135
+      }
+    }
+  },
+  "cross_domain_overlap": {
+    "news_vs_web": {
+      "docs_a": 17,
+      "docs_b": 11696,
+      "near_dups_in_b": 0,
+      "overlap_rate": 0.0
+    }
+  },
+  "updated_at": "2026-12-03T16:23:07.016902+00:00"
+}

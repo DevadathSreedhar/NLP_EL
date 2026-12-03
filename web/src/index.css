@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mandatory Kannada typography rules:
+ * NEVER apply letter-spacing, text-transform, or codepoint slicing to Kannada script,
+ * because doing so breaks virama conjuncts and vowel ligatures.
+ */
+[lang="kn"],
+.kn-text {
+  font-family: "Noto Sans Kannada", system-ui, sans-serif;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  font-variant-ligatures: normal;
+  word-break: normal;
+}
+
+.kn-serif {
+  font-family: "Noto Serif Kannada", Georgia, serif;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "domain": "wiki",
+    "raw_path": "C:\\Users\\Sreedhar Prasad\\.gemini\\antigravity\\scratch\\kobs\\data\\raw\\wiki\\wiki_raw.txt",
+    "normalized_path": "C:\\Users\\Sreedhar Prasad\\.gemini\\antigravity\\scratch\\kobs\\data\\interim\\wiki\\wiki_norm.txt",
+    "before": {
+      "file_mime_encoding": "utf-8",
+      "charset_normalizer_encoding": "utf_8",
+      "charset_normalizer_confidence": 0.9398,
+      "has_bom": false,
+      "bom_type": null,
+      "crlf_count": 0,
+      "cr_count": 0,
+      "lf_count": 1481952,
+      "nul_bytes": 0,
+      "byte_size": 443843390,
+      "sha256": "8f72be72365eff85675629d36dd14b69173e68ca5dfe44463e8f8a9bb011091e"
+    },
+    "after": {
+      "file_mime_encoding": "utf-8",
+      "charset_normalizer_encoding": "utf_8",
+      "charset_normalizer_confidence": 0.9398,
+      "has_bom": false,
+      "bom_type": null,
+      "crlf_count": 0,
+      "cr_count": 0,
+      "lf_count": 1481952,
+      "nul_bytes": 0,
+      "byte_size": 443843390,
+      "sha256": "8f72be72365eff85675629d36dd14b69173e68ca5dfe44463e8f8a9bb011091e"
+    },
+    "commands_run": [
+      "file -b --mime-encoding C:/Users/Sreedhar Prasad/.gemini/antigravity/scratch/kobs/data/raw/wiki/wiki_raw.txt  # -> utf-8",
+      "file -b --mime-encoding C:/Users/Sreedhar Prasad/.gemini/antigravity/scratch/kobs/data/interim/wiki/wiki_norm.txt  # -> utf-8"
+    ],
+    "audited_at": "2026-12-03T16:47:15.309382+00:00"
+  },
+  {
+    "domain": "news",
+    "raw_path": "C:\\Users\\Sreedhar Prasad\\.gemini\\antigravity\\scratch\\kobs\\data\\raw\\news\\news_raw.txt",
+    "normalized_path": "C:\\Users\\Sreedhar Prasad\\.gemini\\antigravity\\scratch\\kobs\\data\\interim\\news\\news_norm.txt",
+    "before": {
+      "file_mime_encoding": "utf-8",
+      "charset_normalizer_encoding": "utf_8",
+      "charset_normalizer_confidence": 0.9254,
+      "has_bom": false,
+      "bom_type": null,
+      "crlf_count": 0,
+      "cr_count": 0,
+      "lf_count": 245,
+      "nul_bytes": 0,
+      "byte_size": 29963,
+      "sha256": "f7cc2f41207b8312881b9d6e67df188e44f5d6570335879aaa839f1d8d8d6f07"
+    },
+    "after": {
+      "file_mime_encoding": "utf-8",
+      "charset_normalizer_encoding": "utf_8",
+      "charset_normalizer_confidence": 0.9254,
+      "has_bom": false,
+      "bom_type": null,
+      "crlf_count": 0,
+      "cr_count": 0,
+      "lf_count": 245,
+      "nul_bytes": 0,
+      "byte_size": 29963,
+      "sha256": "f7cc2f41207b8312881b9d6e67df188e44f5d6570335879aaa839f1d8d8d6f07"
+    },
+    "commands_run": [
+      "file -b --mime-encoding C:/Users/Sreedhar Prasad/.gemini/antigravity/scratch/kobs/data/raw/news/news_raw.txt  # -> utf-8",
+      "file -b --mime-encoding C:/Users/Sreedhar Prasad/.gemini/antigravity/scratch/kobs/data/interim/news/news_norm.txt  # -> utf-8"
+    ],
+    "audited_at": "2026-12-03T16:10:55.530299+00:00"
+  },
+  {
+    "domain": "web",
+    "raw_path": "C:\\Users\\Sreedhar Prasad\\.gemini\\antigravity\\scratch\\kobs\\data\\raw\\web\\web_raw.txt",
+    "normalized_path": "C:\\Users\\Sreedhar Prasad\\.gemini\\antigravity\\scratch\\kobs\\data\\interim\\web\\web_norm.txt",
+    "before": {
+      "file_mime_encoding": "utf-8",
+      "charset_normalizer_encoding": "utf_8",
+      "charset_normalizer_confidence": 1.0,
+      "has_bom": false,
+      "bom_type": null,
+      "crlf_count": 0,
+      "cr_count": 0,
+      "lf_count": 123108,
+      "nul_bytes": 0,
+      "byte_size": 64323008,
+      "sha256": "6bdf6d595d712ee01eb46e381b91804cf24d775316d23dd6f27e2274c5877258"
+    },
+    "after": {
+      "file_mime_encoding": "utf-8",
+      "charset_normalizer_encoding": "utf_8",
+      "charset_normalizer_confidence": 1.0,
+      "has_bom": false,
+      "bom_type": null,
+      "crlf_count": 0,
+      "cr_count": 0,
+      "lf_count": 123108,
+      "nul_bytes": 0,
+      "byte_size": 64323008,
+      "sha256": "6bdf6d595d712ee01eb46e381b91804cf24d775316d23dd6f27e2274c5877258"
+    },
+    "commands_run": [
+      "file -b --mime-encoding C:/Users/Sreedhar Prasad/.gemini/antigravity/scratch/kobs/data/raw/web/web_raw.txt  # -> utf-8",
+      "file -b --mime-encoding C:/Users/Sreedhar Prasad/.gemini/antigravity/scratch/kobs/data/interim/web/web_norm.txt  # -> utf-8"
+    ],
+    "audited_at": "2026-12-03T16:23:19.078918+00:00"
+  },
+  {
+    "domain": "lit",
+    "raw_path": "C:\\Users\\Sreedhar Prasad\\.gemini\\antigravity\\scratch\\kobs\\data\\raw\\lit\\lit_raw.txt",
+    "normalized_path": "C:\\Users\\Sreedhar Prasad\\.gemini\\antigravity\\scratch\\kobs\\data\\interim\\lit\\lit_norm.txt",
+    "before": {
+      "file_mime_encoding": "utf-8",
+      "charset_normalizer_encoding": "utf_8",
+      "charset_normalizer_confidence": 0.9852,
+      "has_bom": false,
+      "bom_type": null,
+      "crlf_count": 0,
+      "cr_count": 0,
+      "lf_count": 472861,
+      "nul_bytes": 0,
+      "byte_size": 195967783,
+      "sha256": "9a7b74a4d09b5821921504931b09bd1a7962908528e43ee2cf1111c07a013fa2"
+    },
+    "after": {
+      "file_mime_encoding": "utf-8",
+      "charset_normalizer_encoding": "utf_8",
+      "charset_normalizer_confidence": 0.9852,
+      "has_bom": false,
+      "bom_type": null,
+      "crlf_count": 0,
+      "cr_count": 0,
+      "lf_count": 472861,
+      "nul_bytes": 0,
+      "byte_size": 195967783,
+      "sha256": "9a7b74a4d09b5821921504931b09bd1a7962908528e43ee2cf1111c07a013fa2"
+    },
+    "commands_run": [
+      "file -b --mime-encoding C:/Users/Sreedhar Prasad/.gemini/antigravity/scratch/kobs/data/raw/lit/lit_raw.txt  # -> utf-8",
+      "file -b --mime-encoding C:/Users/Sreedhar Prasad/.gemini/antigravity/scratch/kobs/data/interim/lit/lit_norm.txt  # -> utf-8"
+    ],
+    "audited_at": "2026-12-03T16:33:46.145776+00:00"
+  }
+]

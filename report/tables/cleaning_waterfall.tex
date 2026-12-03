@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Cleaning Pipeline Waterfall (lit)}
+\begin{tabular}{lllllll}
+\toprule
+stage\_id & stage\_name & tokens\_before & tokens\_after & types\_before & types\_after & hapax\_after \\
+\midrule
+S0 & raw & 8293135 & 8293135 & 1441008 & 1441008 & 983753 \\
+S1 & markup\_strip & 8293135 & 8292964 & 1441008 & 1440870 & 983644 \\
+S2 & unicode\_norm & 8292964 & 8292910 & 1440870 & 1440363 & 983025 \\
+S3 & joiner\_policy & 8292910 & 8292908 & 1440363 & 1439156 & 981781 \\
+S4 & punct\_policy & 8292908 & 8460512 & 1439156 & 1166457 & 755536 \\
+S5 & numeral\_policy & 8460512 & 8460512 & 1166457 & 1141814 & 740915 \\
+S6 & script\_filter & 8460512 & 8380316 & 1141814 & 1110827 & 715451 \\
+S7 & dedup & 8380316 & 8277336 & 1110827 & 1110823 & 723137 \\
+S8 & short\_noise\_filter & 8277336 & 8207577 & 1110823 & 1097624 & 712626 \\
+S9 & min\_freq\_flag & 8207577 & 8207577 & 1097624 & 1097624 & 712626 \\
+\bottomrule
+\end{tabular}
+\end{table}

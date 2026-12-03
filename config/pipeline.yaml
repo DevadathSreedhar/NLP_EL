@@ -1,0 +1,110 @@
+default_preset: standard
+
+stages:
+  S0:
+    name: raw
+    enabled: true
+    params: {}
+  S1:
+    name: markup_strip
+    enabled: true
+    params:
+      url_mode: remove   # remove | placeholder
+      email_mode: remove
+      mention_mode: remove
+  S2:
+    name: unicode_norm
+    enabled: true
+    params:
+      form: NFC
+      strip_controls: true
+      normalize_confusables: true
+  S3:
+    name: joiner_policy
+    enabled: true
+    params:
+      mode: strip_redundant  # keep | strip_all | strip_redundant | report_only
+  S4:
+    name: punct_policy
+    enabled: true
+    params:
+      mode: strip  # strip | keep_separate | drop
+  S5:
+    name: numeral_policy
+    enabled: true
+    params:
+      mode: placeholder  # drop | placeholder | keep | normalize_ascii
+  S6:
+    name: script_filter
+    enabled: true
+    params:
+      mode: pure_kannada  # pure_kannada | keep_latin_placeholder | drop_foreign | keep_all
+  S7:
+    name: dedup
+    enabled: true
+    params:
+      exact_line: true
+      near_doc: true
+      jaccard_threshold: 0.85
+  S8:
+    name: short_noise_filter
+    enabled: true
+    params:
+      min_kannada_ratio: 0.6
+      min_tokens: 3
+      max_repeated_ngram_ratio: 0.4
+  S9:
+    name: min_freq_flag
+    enabled: true
+    params:
+      hapax_threshold: 1
+      suggest_levenshtein: true
+
+presets:
+  raw:
+    S0: { enabled: true, params: {} }
+    S1: { enabled: false, params: { url_mode: remove, email_mode: remove, mention_mode: remove } }
+    S2: { enabled: false, params: { form: NFC, strip_controls: false, normalize_confusables: false } }
+    S3: { enabled: false, params: { mode: keep } }
+    S4: { enabled: false, params: { mode: keep_separate } }
+    S5: { enabled: false, params: { mode: keep } }
+    S6: { enabled: false, params: { mode: keep_all } }
+    S7: { enabled: false, params: { exact_line: false, near_doc: false, jaccard_threshold: 0.85 } }
+    S8: { enabled: false, params: { min_kannada_ratio: 0.0, min_tokens: 1, max_repeated_ngram_ratio: 1.0 } }
+    S9: { enabled: false, params: { hapax_threshold: 1, suggest_levenshtein: false } }
+
+  minimal:
+    S0: { enabled: true, params: {} }
+    S1: { enabled: true, params: { url_mode: remove, email_mode: remove, mention_mode: remove } }
+    S2: { enabled: true, params: { form: NFC, strip_controls: true, normalize_confusables: true } }
+    S3: { enabled: true, params: { mode: keep } }
+    S4: { enabled: true, params: { mode: strip } }
+    S5: { enabled: false, params: { mode: keep } }
+    S6: { enabled: false, params: { mode: keep_all } }
+    S7: { enabled: false, params: { exact_line: false, near_doc: false, jaccard_threshold: 0.85 } }
+    S8: { enabled: false, params: { min_kannada_ratio: 0.0, min_tokens: 1, max_repeated_ngram_ratio: 1.0 } }
+    S9: { enabled: true, params: { hapax_threshold: 1, suggest_levenshtein: true } }
+
+  standard:
+    S0: { enabled: true, params: {} }
+    S1: { enabled: true, params: { url_mode: remove, email_mode: remove, mention_mode: remove } }
+    S2: { enabled: true, params: { form: NFC, strip_controls: true, normalize_confusables: true } }
+    S3: { enabled: true, params: { mode: strip_redundant } }
+    S4: { enabled: true, params: { mode: strip } }
+    S5: { enabled: true, params: { mode: placeholder } }
+    S6: { enabled: true, params: { mode: pure_kannada } }
+    S7: { enabled: true, params: { exact_line: true, near_doc: true, jaccard_threshold: 0.85 } }
+    S8: { enabled: true, params: { min_kannada_ratio: 0.6, min_tokens: 3, max_repeated_ngram_ratio: 0.4 } }
+    S9: { enabled: true, params: { hapax_threshold: 1, suggest_levenshtein: true } }
+
+  aggressive:
+    S0: { enabled: true, params: {} }
+    S1: { enabled: true, params: { url_mode: remove, email_mode: remove, mention_mode: remove } }
+    S2: { enabled: true, params: { form: NFC, strip_controls: true, normalize_confusables: true } }
+    S3: { enabled: true, params: { mode: strip_all } }
+    S4: { enabled: true, params: { mode: strip } }
+    S5: { enabled: true, params: { mode: drop } }
+    S6: { enabled: true, params: { mode: pure_kannada } }
+    S7: { enabled: true, params: { exact_line: true, near_doc: true, jaccard_threshold: 0.80 } }
+    S8: { enabled: true, params: { min_kannada_ratio: 0.8, min_tokens: 5, max_repeated_ngram_ratio: 0.3 } }
+    S9: { enabled: true, params: { hapax_threshold: 1, suggest_levenshtein: true } }
